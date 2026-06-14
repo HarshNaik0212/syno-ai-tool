@@ -1,0 +1,22 @@
+[
+  {"text": "This movie was absolutely fantastic! The acting was superb and the storyline kept me engaged throughout.", "label": "positive"},
+  {"text": "Terrible experience. The plot was predictable and the characters were one-dimensional.", "label": "negative"},
+  {"text": "A masterpiece of modern cinema. Every scene was carefully crafted to perfection.", "label": "positive"},
+  {"text": "I was disappointed by the lack of character development and weak dialogue.", "label": "negative"},
+  {"text": "One of the best films I've seen this year. Highly recommended!", "label": "positive"},
+  {"text": "Waste of time and money. The script was lazy and the acting was wooden.", "label": "negative"},
+  {"text": "Brilliant performances from the entire cast. A must-watch movie.", "label": "positive"},
+  {"text": "The movie had potential but the execution was poor and the ending was unsatisfying.", "label": "negative"},
+  {"text": "An emotional rollercoaster that left me in tears. Beautiful storytelling.", "label": "positive"},
+  {"text": "Boring and uninspired. I struggled to stay awake during this film.", "label": "negative"},
+  {"text": "Incredible cinematography and a powerful narrative. This film is art.", "label": "positive"},
+  {"text": "The worst movie I've seen in years. Avoid at all costs.", "label": "negative"},
+  {"text": "A delightful surprise! Exceeded all my expectations.", "label": "positive"},
+  {"text": "Mediocre at best. Nothing memorable about this film.", "label": "negative"},
+  {"text": "Outstanding! Every moment was pure magic on screen.", "label": "positive"},
+  {"text": "The pacing was off and the humor fell flat. Not worth watching.", "label": "negative"},
+  {"text": "A triumph of filmmaking. This is why I love cinema.", "label": "positive"},
+  {"text": "Awful script, terrible acting, and a complete waste of talent.", "label": "negative"},
+  {"text": "Phenomenal movie experience. The soundtrack alone is worth it.", "label": "positive"},
+  {"text": "I regret watching this. The storyline made no sense.", "label": "negative"}
+]

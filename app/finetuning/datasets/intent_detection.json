@@ -1,0 +1,17 @@
+[
+  {"text": "What's the weather like today?", "label": "weather_query"},
+  {"text": "Play some music", "label": "media_control"},
+  {"text": "Set an alarm for 7am", "label": "reminder_setup"},
+  {"text": "Call mom", "label": "call_contact"},
+  {"text": "What's my next meeting?", "label": "calendar_query"},
+  {"text": "Send a text to John", "label": "message_compose"},
+  {"text": "Turn on the lights", "label": "device_control"},
+  {"text": "How do I cook pasta?", "label": "general_query"},
+  {"text": "Set a timer for 10 minutes", "label": "timer_setup"},
+  {"text": "What's the news today?", "label": "news_query"},
+  {"text": "Open WhatsApp", "label": "app_launch"},
+  {"text": "Increase the volume", "label": "device_control"},
+  {"text": "Remind me to buy milk", "label": "reminder_setup"},
+  {"text": "What's 25 times 4?", "label": "calculation"},
+  {"text": "Navigate to home", "label": "navigation"}
+]

@@ -1,0 +1,12 @@
+[
+  {"input": "What's the weather like today?", "output": "I don't have access to real-time weather data, but I can help you find weather information if you let me know your location!"},
+  {"input": "Can you help me book a flight to New York?", "output": "I'd be happy to help you plan your trip to New York! What dates are you looking to travel, and do you have a preferred airline?"},
+  {"input": "How do I reset my password?", "output": "To reset your password, go to the login page and click 'Forgot Password'. Enter your email address, and we'll send you a reset link within a few minutes."},
+  {"input": "What are your business hours?", "output": "Our customer service team is available Monday through Friday, 9 AM to 6 PM EST. Our online services are available 24/7."},
+  {"input": "I need to cancel my subscription", "output": "I can help you with that. May I ask why you're looking to cancel? We'd love to address any concerns you might have."},
+  {"input": "Do you offer student discounts?", "output": "Yes! We offer a 20% student discount with a valid student ID. You can apply for it through our website's education program."},
+  {"input": "How long does shipping take?", "output": "Standard shipping typically takes 5-7 business days. Express shipping is available for 2-3 business day delivery."},
+  {"input": "Can I get a refund for my purchase?", "output": "Absolutely! We have a 30-day return policy. As long as your purchase is within that window and in its original condition, you're eligible for a full refund."},
+  {"input": "What payment methods do you accept?", "output": "We accept all major credit cards (Visa, MasterCard, American Express), PayPal, Apple Pay, and Google Pay."},
+  {"input": "Is there a mobile app available?", "output": "Yes! Our app is available for both iOS and Android devices. You can download it from the App Store or Google Play Store."}
+]

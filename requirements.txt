@@ -1,0 +1,62 @@
+# FastAPI & Server
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+
+# Groq AI
+groq
+
+# Data Processing
+pandas
+polars
+numpy
+dask[dataframe]
+
+# Database
+sqlalchemy
+alembic
+psycopg2-binary
+asyncpg
+aiosqlite
+
+# Task Queue
+celery
+redis
+
+# ML & Synthetic Data
+scikit-learn
+torch
+sdv
+imbalanced-learn
+
+# Storage
+boto3
+google-cloud-storage
+
+# Profiling & Viz
+ydata-profiling
+matplotlib
+plotly
+seaborn
+
+# Utilities
+python-dotenv
+python-jose[cryptography]
+passlib[bcrypt]
+aiofiles
+httpx
+
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
+
+# Fine-tuning & LLM
+transformers
+peft
+datasets
+accelerate
+sentencepiece
+protobuf

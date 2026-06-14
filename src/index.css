@@ -1,0 +1,225 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-text-primary font-sans;
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-border rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-[#484F58];
+  }
+
+  ::selection {
+    @apply bg-accent/30;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded px-3 py-1.5 text-sm font-medium
+           bg-accent text-white hover:bg-accent-hover transition-colors
+           disabled:opacity-50 disabled:cursor-not-allowed
+           focus:outline-none focus:ring-2 focus:ring-accent/50;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded px-3 py-1.5 text-sm font-medium
+           bg-surface border border-border text-text-primary hover:bg-[#1C2128] transition-colors
+           disabled:opacity-50 disabled:cursor-not-allowed
+           focus:outline-none focus:ring-2 focus:ring-accent/50;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center rounded px-2 py-1 text-sm font-medium
+           text-text-secondary hover:text-text-primary hover:bg-[#1C2128]/50 transition-colors
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .input-default {
+    @apply w-full rounded bg-surface border border-border px-3 py-1.5 text-sm text-text-primary
+           placeholder:text-text-secondary
+           focus:outline-none focus:ring-2 focus:ring-accent/50 focus:border-accent
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .card {
+    @apply rounded bg-surface border border-border p-4 shadow-subtle;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded px-2 py-0.5 text-xs font-medium;
+  }
+
+  .badge-success {
+    @apply badge bg-success/10 text-success border border-success/20;
+  }
+
+  .badge-warning {
+    @apply badge bg-warning/10 text-warning border border-warning/20;
+  }
+
+  .badge-error {
+    @apply badge bg-error/10 text-error border border-error/20;
+  }
+
+  .badge-info {
+    @apply badge bg-accent/10 text-accent border border-accent/20;
+  }
+
+  .badge-neutral {
+    @apply badge bg-[#1C2128] text-text-secondary border border-border;
+  }
+}
+
+@layer utilities {
+  /* Chat animations */
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes pulse-dot {
+    0%, 100% {
+      opacity: 0.4;
+      transform: scale(0.8);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -200% 0;
+    }
+    100% {
+      background-position: 200% 0;
+    }
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.2s ease-out;
+  }
+
+  .typing-dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: rgb(88 166 255 / 0.6);
+    animation: pulse-dot 1.4s ease-in-out infinite;
+  }
+
+  .typing-dot:nth-child(2) {
+    animation-delay: 0.2s;
+  }
+
+  .typing-dot:nth-child(3) {
+    animation-delay: 0.4s;
+  }
+
+  /* Markdown styling */
+  .markdown-content {
+    h1, h2, h3, h4, h5, h6 {
+      @apply font-semibold mt-3 mb-2 text-text-primary;
+    }
+
+    h1 { @apply text-lg; }
+    h2 { @apply text-base; }
+    h3 { @apply text-sm; }
+
+    p {
+      @apply my-2;
+    }
+
+    ul, ol {
+      @apply ml-4 my-2;
+    }
+
+    ul {
+      @apply list-disc;
+    }
+
+    ol {
+      @apply list-decimal;
+    }
+
+    li {
+      @apply my-1;
+    }
+
+    code {
+      @apply px-1.5 py-0.5 rounded bg-[#1C2128] text-accent font-mono text-xs;
+    }
+
+    pre {
+      @apply p-3 rounded bg-[#0E1117] border border-border overflow-x-auto my-2;
+    }
+
+    pre code {
+      @apply bg-transparent p-0 text-text-primary;
+    }
+
+    strong {
+      @apply font-semibold text-text-primary;
+    }
+
+    em {
+      @apply italic;
+    }
+
+    a {
+      @apply text-accent hover:text-accent-hover underline;
+    }
+
+    blockquote {
+      @apply pl-3 border-l-2 border-border text-text-secondary italic my-2;
+    }
+
+    table {
+      @apply w-full border-collapse my-2 text-sm;
+    }
+
+    th, td {
+      @apply border border-border px-2 py-1 text-left;
+    }
+
+    th {
+      @apply bg-[#1C2128] font-semibold;
+    }
+  }
+
+  /* Line clamp utility */
+  .line-clamp-\[15\] {
+    display: -webkit-box;
+    -webkit-line-clamp: 15;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}

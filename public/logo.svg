@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Black background box -->
+  <rect width="64" height="64" rx="12" fill="#0E1117"/>
+  
+  <!-- Owl body -->
+  <ellipse cx="32" cy="36" rx="18" ry="20" fill="#58A6FF" stroke="#1F6FEB" stroke-width="2"/>
+  
+  <!-- Head -->
+  <ellipse cx="32" cy="20" rx="14" ry="12" fill="#58A6FF" stroke="#1F6FEB" stroke-width="2"/>
+  
+  <!-- Left eye -->
+  <circle cx="25" cy="19" r="6" fill="#0E1117" stroke="#1F6FEB" stroke-width="1.5"/>
+  <circle cx="25" cy="19" r="3" fill="#E6EDF3"/>
+  <circle cx="26" cy="18" r="1" fill="#58A6FF"/>
+  
+  <!-- Right eye -->
+  <circle cx="39" cy="19" r="6" fill="#0E1117" stroke="#1F6FEB" stroke-width="1.5"/>
+  <circle cx="39" cy="19" r="3" fill="#E6EDF3"/>
+  <circle cx="40" cy="18" r="1" fill="#58A6FF"/>
+  
+  <!-- Beak -->
+  <path d="M 30 23 L 32 27 L 34 23 Z" fill="#0E1117"/>
+  
+  <!-- Ears -->
+  <path d="M 20 14 L 18 6 L 26 12 Z" fill="#58A6FF" stroke="#1F6FEB" stroke-width="1.5"/>
+  <path d="M 44 14 L 46 6 L 38 12 Z" fill="#58A6FF" stroke="#1F6FEB" stroke-width="1.5"/>
+  
+  <!-- Wings -->
+  <path d="M 14 32 Q 8 36 14 44" fill="none" stroke="#1F6FEB" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 50 32 Q 56 36 50 44" fill="none" stroke="#1F6FEB" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Data nodes (representing data processing) -->
+  <circle cx="20" cy="40" r="1.5" fill="#0E1117"/>
+  <circle cx="32" cy="44" r="1.5" fill="#0E1117"/>
+  <circle cx="44" cy="40" r="1.5" fill="#0E1117"/>
+  <line x1="20" y1="40" x2="32" y2="44" stroke="#0E1117" stroke-width="0.5"/>
+  <line x1="32" y1="44" x2="44" y2="40" stroke="#0E1117" stroke-width="0.5"/>
+</svg>

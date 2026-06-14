@@ -1,0 +1,98 @@
+version: '3.8'
+
+services:
+  # Main API Service (run locally - not in Docker)
+  # syno-ai:
+  #   build: .
+  #   container_name: syno-ai-api
+  #   ports:
+  #     - "8000:8000"
+  #   environment:
+  #     - DATABASE_URL=postgresql+asyncpg://syno_ai:syno_ai_secret@postgres:5432/syno_ai
+  #     - GROQ_API_KEY=${GROQ_API_KEY}
+  #     - GROQ_MODEL=llama-3.1-8b-instant
+  #     - LOG_LEVEL=INFO
+  #     - STORAGE_PATH=/app/storage
+  #   volumes:
+  #     - ./storage:/app/storage
+  #     - ./logs:/app/logs
+  #   depends_on:
+  #     postgres:
+  #       condition: service_healthy
+  #     redis:
+  #       condition: service_started
+  #   networks:
+  #     - syno-network
+  #   restart: unless-stopped
+
+  # Redis for caching and task queue
+  redis:
+    image: redis:7-alpine
+    container_name: syno-ai-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    networks:
+      - syno-network
+    restart: unless-stopped
+
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15-alpine
+    container_name: syno-ai-postgres
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_USER=syno_ai
+      - POSTGRES_PASSWORD=syno_ai_secret
+      - POSTGRES_DB=syno_ai
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U syno_ai -d syno_ai"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+      - syno-network
+    restart: unless-stopped
+  # worker:
+  #   build: .
+  #   container_name: syno-ai-worker
+  #   command: celery -A app.worker worker --loglevel=info
+  #   environment:
+  #     - DATABASE_URL=sqlite+aiosqlite:///./syno_ai.db
+  #     - REDIS_URL=redis://redis:6379/0
+  #     - GROQ_API_KEY=${GROQ_API_KEY}
+  #   volumes:
+  #     - ./storage:/app/storage
+  #     - ./logs:/app/logs
+  #   depends_on:
+  #     - redis
+  #   networks:
+  #     - syno-network
+  #   restart: unless-stopped
+
+  # Optional: Flower (Celery monitoring)
+  # flower:
+  #   build: .
+  #   container_name: syno-ai-flower
+  #   command: celery -A app.worker flower --port=5555
+  #   ports:
+  #     - "5555:5555"
+  #   environment:
+  #     - REDIS_URL=redis://redis:6379/0
+  #   depends_on:
+  #     - redis
+  #   networks:
+  #     - syno-network
+
+volumes:
+  redis-data:
+  postgres-data:
+
+networks:
+  syno-network:
+    driver: bridge
